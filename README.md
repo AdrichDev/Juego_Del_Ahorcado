@@ -1,4 +1,3 @@
-
 # PROGRAMA JUEGO DEL AHORCADO EN JAVA
 
 Hola!! Soy **Adrián Chozas**, estudiante de Grado Superior de Diseño de Aplicaciones Multiplataforma.
