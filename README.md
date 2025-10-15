@@ -1,12 +1,4 @@
-Está muy bien y claro. Solo ajustaría 3 cosillas:
 
-1. En **Descarga** pone *NumerosLoteria.jar* (debería ser el JAR del ahorcado).
-2. Hay un bloque de código con cierre de **4 backticks** en CMD y un **```** suelto al final; eso rompe el Markdown.
-3. Homogeneiza el nombre del archivo: si tu JAR es `Juego_Del_Ahorcado.jar`, usa ese en todas las secciones.
-
-Te lo dejo corregido y listo para pegar:
-
-````markdown
 # PROGRAMA JUEGO DEL AHORCADO EN JAVA
 
 Hola!! Soy **Adrián Chozas**, estudiante de Grado Superior de Diseño de Aplicaciones Multiplataforma.
@@ -19,7 +11,12 @@ Aparte verás impreso el **dibujo del ahorcado** cada vez que vayas fallando.
 
 Si hay alguna mejora que te gustaría que añadiese, **simplemente dímelo**.
 
----
+
+> El juego cuenta con 4 clases:
+> 1. **Diccionario** en el cual implementamos todas las palabras que se van a elegir aleatoriamente
+> 2. **Horcas** en ella encontramos todas dibujadas para que directamente se apliquen al ir fallando respuestas
+> 3. **JuegoAhorcado** que es el Main de nuestro proyecto
+> 4. **Palabra** en el cual vemos el codigo de como se selecciona la palabra al azar y el posterior uso al ir incluyendo letras
 
 ## Descarga
 
